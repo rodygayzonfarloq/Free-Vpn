@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">तेज़ • सुरक्षित • निजी</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_servers">सर्वर</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <string name="tap_to_connect">कनेक्ट करने के लिए टैप करें</string>
+    <string name="tap_to_cancel">कनेक्ट हो रहा है…</string>
+    <string name="tap_to_disconnect">कनेक्टेड</string>
+    <string name="status_ready">कनेक्ट के लिए तैयार…</string>
+    <string name="status_loading">सर्वर लोड हो रहे हैं…</string>
+    <string name="status_connected">कनेक्टेड</string>
+    <string name="status_no_servers">कोई सर्वर उपलब्ध नहीं</string>
+    <string name="best_server">सबसे अच्छा सर्वर</string>
+    <string name="auto_fastest">सबसे तेज़ सर्वर (ऑटो)</string>
+    <string name="feat_fast">अल्ट्रा फ़ास्ट</string>
+    <string name="feat_fast_sub">हाई स्पीड</string>
+    <string name="feat_secure">सुरक्षित कनेक्शन</string>
+    <string name="feat_secure_sub">एन्क्रिप्टेड टनल</string>
+    <string name="feat_nologs">नो लॉग्स</string>
+    <string name="feat_nologs_sub">ऐप कोई गतिविधि सेव नहीं करता</string>
+    <string name="feat_access">सभी साइट खोलें</string>
+    <string name="feat_access_sub">ब्लॉक सामग्री खोलें</string>
+    <string name="menu_log">कनेक्शन लॉग</string>
+    <string name="menu_faq">अक्सर पूछे जाने वाले प्रश्न</string>
+    <string name="menu_about">हमारे बारे में</string>
+    <string name="menu_share">ऐप शेयर करें</string>
+    <string name="share_text">India VPN lite आज़माएँ – एक मुफ़्त और आसान VPN ऐप।</string>
+    <string name="share_chooser">इससे शेयर करें</string>
+
+    <string name="servers_title">सर्वर</string>
+    <string name="tab_all">सभी</string>
+    <string name="tab_india">भारत</string>
+    <string name="tab_fastest">सबसे तेज़</string>
+    <string name="fastest_server">सबसे तेज़ सर्वर</string>
+    <string name="auto_select">ऑटो चुनें</string>
+    <string name="recommended">अनुशंसित</string>
+    <string name="servers_count">%1$d सर्वर</string>
+    <string name="server_one">1 सर्वर</string>
+    <string name="ping_ms">%1$d ms</string>
+    <string name="speed_mbps">%1$d Mbps</string>
+    <string name="best_performance">बेहतरीन प्रदर्शन</string>
+    <string name="pick_server">सर्वर चुनें</string>
+    <string name="servers_empty">कोई सर्वर नहीं मिला। रीफ़्रेश करने के लिए नीचे खींचें।</string>
+    <string name="servers_error">सर्वर सूची लोड नहीं हो सकी। अपना इंटरनेट जाँचें।</string>
+    <string name="servers_updated">सर्वर सूची अपडेट हुई</string>
+    <string name="retry">फिर कोशिश करें</string>
+
+    <string name="connecting">कनेक्ट हो रहा है…</string>
+    <string name="connecting_wait">कृपया प्रतीक्षा करें, हम सबसे\nअच्छे सर्वर से कनेक्ट कर रहे हैं</string>
+    <string name="step_finding">सबसे तेज़ सर्वर खोजा जा रहा है…</string>
+    <string name="step_tunnel">सुरक्षित टनल बनाई जा रही है…</string>
+    <string name="step_almost">बस हो ही गया…</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="connected">कनेक्टेड!</string>
+    <string name="uploaded">अपलोड</string>
+    <string name="downloaded">डाउनलोड</string>
+    <string name="disconnect">डिस्कनेक्ट</string>
+    <string name="privacy_on">आपकी ऑनलाइन प्राइवेसी\nअब सुरक्षित है</string>
+    <string name="ip_copied">IP पता कॉपी हो गया</string>
+    <string name="trying_next">सर्वर जवाब नहीं दे रहा, दूसरा आज़माया जा रहा है…</string>
+    <string name="err_permission">VPN की अनुमति नहीं मिली।</string>
+    <string name="err_failed">कनेक्ट नहीं हो सका। कृपया दूसरा सर्वर चुनें।</string>
+    <string name="err_download">सर्वर प्रोफ़ाइल डाउनलोड नहीं हो सकी।</string>
+    <string name="err_no_server">सर्वर सूची खाली है। सर्वर टैब पर रीफ़्रेश करें।</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="version_fmt">वर्ज़न %1$s</string>
+    <string name="vpn_protocol">VPN प्रोटोकॉल</string>
+    <string name="auto_connect">ऑटो कनेक्ट</string>
+    <string name="notification">नोटिफ़िकेशन</string>
+    <string name="app_theme">ऐप थीम</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="language">भाषा</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="terms">सेवा की शर्तें</string>
+    <string name="about_us">हमारे बारे में</string>
+    <string name="contact_support">सहायता से संपर्क करें</string>
+    <string name="protocol_info">India VPN lite ओपन-सोर्स OpenVPN प्रोटोकॉल से कनेक्ट होता है।</string>
+    <string name="no_mail_app">कोई ईमेल ऐप नहीं मिला।</string>
+    <string name="ok">ठीक है</string>
+
+    <string name="about_body">India VPN lite मुफ़्त OpenVPN सर्वरों के ज़रिए आपको दुनिया में कहीं से भी अपनी पसंदीदा वेबसाइट और ऐप सुरक्षित रूप से खोलने में मदद करता है।</string>
+    <string name="about_1">तेज़ OpenVPN सर्वर</string>
+    <string name="about_2">एन्क्रिप्टेड VPN टनल</string>
+    <string name="about_3">कोई अकाउंट या साइन-अप नहीं</string>
+    <string name="about_4">ग्लोबल सर्वर, हर 3 घंटे में अपडेट</string>
+    <string name="made_with">आपके लिए ❤ से बनाया गया</string>
+
+    <string name="log_title">कनेक्शन लॉग</string>
+    <string name="log_connected">कनेक्टेड</string>
+    <string name="log_disconnected">डिस्कनेक्टेड</string>
+    <string name="log_empty">अभी तक कोई कनेक्शन नहीं।</string>
+    <string name="log_clear">लॉग साफ़ करें</string>
+    <string name="log_clear_confirm">पूरा कनेक्शन लॉग हटाएँ?</string>
+    <string name="log_mb">%1$s MB</string>
+    <string name="delete">हटाएँ</string>
+
+    <string name="faq_title">अक्सर पूछे जाने वाले प्रश्न</string>
+    <string name="faq_q1">क्या India VPN lite मुफ़्त है?</string>
+    <string name="faq_a1">हाँ। ऐप मुफ़्त है, इसमें विज्ञापन नहीं हैं और कोई पेड प्लान नहीं है।</string>
+    <string name="faq_q2">कनेक्ट कैसे करें?</string>
+    <string name="faq_a2">होम टैब खोलकर बड़े पावर बटन पर टैप करें। ऐप आपके लिए सबसे तेज़ सर्वर चुन लेता है। खुद देश चुनने के लिए सर्वर टैब में जाकर किसी देश पर टैप करें।</string>
+    <string name="faq_q3">क्या इसका उपयोग सुरक्षित है?</string>
+    <string name="faq_a3">आपका ट्रैफ़िक फ़ोन और VPN सर्वर के बीच एन्क्रिप्टेड रहता है। ये मुफ़्त सार्वजनिक OpenVPN सर्वर स्वयंसेवकों द्वारा चलाए जाते हैं, इसलिए कनेक्ट रहते हुए बैंकिंग जैसे बेहद संवेदनशील अकाउंट में लॉगिन न करें।</string>
+    <string name="faq_q4">कौन सा प्रोटोकॉल सबसे अच्छा है?</string>
+    <string name="faq_a4">ऐप भरोसेमंद ओपन-सोर्स प्रोटोकॉल OpenVPN का उपयोग करता है। कुछ सेट करने की ज़रूरत नहीं है।</string>
+    <string name="faq_q5">क्या इसे कई डिवाइस पर चला सकते हैं?</string>
+    <string name="faq_a5">हाँ। जिस डिवाइस को सुरक्षित रखना है उस पर ऐप इंस्टॉल करें। अकाउंट की ज़रूरत नहीं है।</string>
+    <string name="faq_q6">कनेक्शन धीमा क्यों है?</string>
+    <string name="faq_a6">मुफ़्त सर्वर कई लोग साझा करते हैं। \"सबसे तेज़\" विकल्प आज़माएँ, अपने पास का सर्वर चुनें या सर्वर टैब पर सूची रीफ़्रेश करें।</string>
+    <string name="faq_q7">सहायता कैसे पाएँ?</string>
+    <string name="faq_a7">सेटिंग्स में \"सहायता से संपर्क करें\" से हमें ईमेल भेजें।</string>
+    <string name="faq_more_help">और मदद चाहिए?</string>
+
+    <string name="privacy_body">India VPN lite आपसे अकाउंट बनाने को नहीं कहता और आपका नाम, ईमेल, ब्राउज़िंग इतिहास या देखी गई वेबसाइटें इकट्ठा नहीं करता।\n\nऐप GitHub से OpenVPN सर्वरों की सार्वजनिक सूची और आपके चुने सर्वर की एक छोटी कॉन्फ़िगरेशन फ़ाइल डाउनलोड करता है। छोटा कनेक्शन इतिहास (सर्वर का नाम, समय और डेटा) सिर्फ़ आपके फ़ोन में रहता है; आप उसे कभी भी कनेक्शन लॉग में हटा सकते हैं।\n\nकनेक्ट रहते समय आपका इंटरनेट ट्रैफ़िक आपके चुने VPN सर्वर से गुज़रता है। ये तीसरे पक्ष द्वारा चलाए जाने वाले मुफ़्त सार्वजनिक सर्वर हैं, इसलिए इन्हें बेहद संवेदनशील कामों के लिए उपयोग न करें।\n\nऐप में कोई विज्ञापन या एनालिटिक्स नहीं है।</string>
+    <string name="terms_body">India VPN lite का उपयोग करके आप सहमत होते हैं कि इसे कानूनी तरीके से इस्तेमाल करेंगे और मुफ़्त सर्वरों का दुरुपयोग (स्पैम, हमले, अवैध सामग्री) नहीं करेंगे।\n\nसेवा \"जैसी है\" के आधार पर दी जाती है; गति, उपलब्धता या सुरक्षा की कोई गारंटी नहीं है। सर्वर तीसरे पक्ष चलाते हैं और कभी भी बंद हो सकते हैं।\n\nVPN के उपयोग और अपने देश के कानूनों के पालन की ज़िम्मेदारी आपकी है।</string>
+</resources>

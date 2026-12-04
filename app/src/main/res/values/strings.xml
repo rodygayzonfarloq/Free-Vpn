@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">India VPN lite</string>
+    <string name="contact_email" translatable="false">admin@fastvpnn.pp.ua</string>
+
+    <string name="tagline">Fast • Secure • Private</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_servers">Servers</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="tap_to_connect">Tap to Connect</string>
+    <string name="tap_to_cancel">Connecting…</string>
+    <string name="tap_to_disconnect">Connected</string>
+    <string name="status_ready">Ready to connect…</string>
+    <string name="status_loading">Loading servers…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_no_servers">No servers available</string>
+    <string name="best_server">Best server</string>
+    <string name="auto_fastest">Fastest server (auto)</string>
+    <string name="feat_fast">Ultra Fast</string>
+    <string name="feat_fast_sub">High Speed</string>
+    <string name="feat_secure">Secure Connection</string>
+    <string name="feat_secure_sub">Encrypted tunnel</string>
+    <string name="feat_nologs">No Logs</string>
+    <string name="feat_nologs_sub">App stores no activity</string>
+    <string name="feat_access">Access All Sites</string>
+    <string name="feat_access_sub">Unblock Content</string>
+    <string name="menu_log">Connection Log</string>
+    <string name="menu_faq">FAQ</string>
+    <string name="menu_about">About Us</string>
+    <string name="menu_share">Share app</string>
+    <string name="share_text">Try India VPN lite – a free, simple VPN app.</string>
+    <string name="share_chooser">Share via</string>
+
+    <!-- Servers -->
+    <string name="servers_title">Servers</string>
+    <string name="tab_all">All</string>
+    <string name="tab_india">India</string>
+    <string name="tab_fastest">Fastest</string>
+    <string name="fastest_server">Fastest Server</string>
+    <string name="auto_select">Auto Select</string>
+    <string name="recommended">Recommended</string>
+    <string name="servers_count">%1$d servers</string>
+    <string name="server_one">1 server</string>
+    <string name="ping_ms">%1$d ms</string>
+    <string name="speed_mbps">%1$d Mbps</string>
+    <string name="best_performance">Best Performance</string>
+    <string name="pick_server">Choose a server</string>
+    <string name="servers_empty">No servers found. Pull down to refresh.</string>
+    <string name="servers_error">Could not load the server list. Check your internet connection.</string>
+    <string name="servers_updated">Server list updated</string>
+    <string name="retry">Retry</string>
+
+    <!-- Connecting / Connected -->
+    <string name="connecting">Connecting…</string>
+    <string name="connecting_wait">Please wait while we\nconnect to the best server</string>
+    <string name="step_finding">Finding fastest server…</string>
+    <string name="step_tunnel">Establishing secure tunnel…</string>
+    <string name="step_almost">Almost there…</string>
+    <string name="cancel">Cancel</string>
+    <string name="connected">Connected!</string>
+    <string name="uploaded">Uploaded</string>
+    <string name="downloaded">Downloaded</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="privacy_on">Your online privacy\nis now protected</string>
+    <string name="ip_copied">IP address copied</string>
+    <string name="trying_next">Server not responding, trying another one…</string>
+    <string name="err_permission">VPN permission was not granted.</string>
+    <string name="err_failed">Could not connect. Please try another server.</string>
+    <string name="err_download">Could not download the server profile.</string>
+    <string name="err_no_server">Server list is empty. Pull to refresh on the Servers tab.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="version_fmt">Version %1$s</string>
+    <string name="vpn_protocol">VPN Protocol</string>
+    <string name="openvpn" translatable="false">OpenVPN</string>
+    <string name="auto_connect">Auto Connect</string>
+    <string name="notification">Notification</string>
+    <string name="app_theme">App Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language">Language</string>
+    <string name="lang_english" translatable="false">English</string>
+    <string name="lang_hindi" translatable="false">हिन्दी</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms">Terms of Service</string>
+    <string name="about_us">About Us</string>
+    <string name="contact_support">Contact Support</string>
+    <string name="protocol_info">India VPN lite connects with the open-source OpenVPN protocol.</string>
+    <string name="no_mail_app">No email app found.</string>
+    <string name="ok">OK</string>
+
+    <!-- About -->
+    <string name="about_body">India VPN lite helps you stay secure and reach your favorite websites and apps from anywhere in the world, using free OpenVPN servers.</string>
+    <string name="about_1">Fast OpenVPN servers</string>
+    <string name="about_2">Encrypted VPN tunnel</string>
+    <string name="about_3">No account, no sign-up</string>
+    <string name="about_4">Global servers, refreshed every 3 hours</string>
+    <string name="made_with">Made with ❤ for you</string>
+
+    <!-- Log -->
+    <string name="log_title">Connection Log</string>
+    <string name="log_connected">Connected</string>
+    <string name="log_disconnected">Disconnected</string>
+    <string name="log_empty">No connections yet.</string>
+    <string name="log_clear">Clear Logs</string>
+    <string name="log_clear_confirm">Delete the whole connection log?</string>
+    <string name="log_mb">%1$s MB</string>
+    <string name="delete">Delete</string>
+
+    <!-- FAQ -->
+    <string name="faq_title">FAQ</string>
+    <string name="faq_q1">Is India VPN lite free?</string>
+    <string name="faq_a1">Yes. The app is free, has no ads and no paid plans.</string>
+    <string name="faq_q2">How to connect?</string>
+    <string name="faq_a2">Open the Home tab and tap the big power button. The app picks the fastest server for you. To choose a country yourself, open the Servers tab and tap one.</string>
+    <string name="faq_q3">Is it safe to use?</string>
+    <string name="faq_a3">Your traffic is encrypted between your phone and the VPN server. The servers are free public OpenVPN servers run by volunteers, so avoid signing in to banking or other highly sensitive accounts while connected.</string>
+    <string name="faq_q4">Which protocol is best?</string>
+    <string name="faq_a4">The app uses OpenVPN, a trusted open-source protocol. There is nothing to configure.</string>
+    <string name="faq_q5">Can I use it on multiple devices?</string>
+    <string name="faq_a5">Yes. Install the app on every device you want to protect. No account is needed.</string>
+    <string name="faq_q6">Why is the connection slow?</string>
+    <string name="faq_a6">Free servers are shared by many people. Try the Fastest option, pick a server that is closer to you, or refresh the list on the Servers tab.</string>
+    <string name="faq_q7">How to get support?</string>
+    <string name="faq_a7">Use Contact Support in Settings to send us an email.</string>
+    <string name="faq_more_help">Need more help?</string>
+
+    <!-- Legal -->
+    <string name="privacy_body">India VPN lite does not ask you to create an account and does not collect your name, email, browsing history or the websites you visit.\n\nThe app downloads a public list of OpenVPN servers from GitHub and a small configuration file for the server you choose. A short connection history (server name, time and data amount) is kept only on your phone; you can delete it any time in Connection Log.\n\nWhile connected, your internet traffic goes through the VPN server you selected. These are free public servers run by third parties, so please do not use them for highly sensitive activity.\n\nThe app has no ads and no analytics.</string>
+    <string name="terms_body">By using India VPN lite you agree to use it lawfully and not to abuse the free servers (spam, attacks, illegal content).\n\nThe service is provided "as is", without any guarantee of speed, availability or security. Servers are run by third parties and may go offline at any time.\n\nYou are responsible for how you use the VPN and for following the laws of your country.</string>
+</resources>

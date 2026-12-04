@@ -1,0 +1,105 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Release signing: reads keystore.properties (gitignored). Debug builds never need it.
+def keystorePropertiesFile = rootProject.file("keystore.properties")
+def keystoreProperties = new Properties()
+def hasSigningConfig = keystorePropertiesFile.exists()
+if (hasSigningConfig) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
+// To ship an update raise both defaults (Play needs a higher versionCode for every upload).
+def appVersionCode = (project.findProperty('appVersionCode') ?: '1').toString().toInteger()
+def appVersionName = (project.findProperty('appVersionName') ?: '1.0.0').toString()
+
+android {
+    namespace 'com.indiavpn.lite'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.indiavpn.lite"
+        minSdk 24
+        targetSdk 36
+        versionCode appVersionCode
+        versionName appVersionName
+        vectorDrawables { useSupportLibrary true }
+
+        // The only "backend" of the app: a plain JSON file on GitHub that lists the OpenVPN servers.
+        // The file is refreshed on GitHub every 3 hours; the app re-downloads it on the same schedule.
+        buildConfigField "String", "SERVERS_URL", "\"https://raw.githubusercontent.com/onfarooq0008-eng/Working-Ovpn/refs/heads/main/servers.json\""
+        buildConfigField "long", "SERVERS_REFRESH_MS", "10800000L" // 3 hours
+    }
+
+    signingConfigs {
+        if (hasSigningConfig) {
+            release {
+                storeFile rootProject.file(keystoreProperties['storeFile'])
+                storePassword keystoreProperties['storePassword']
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (hasSigningConfig) {
+                signingConfig signingConfigs.release
+            }
+            // The OpenVPN engine ships native .so files; FULL bundles their debug symbols into the AAB.
+            ndk {
+                debugSymbolLevel 'FULL'
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+
+    packaging {
+        // REQUIRED by the OpenVPN library: it starts the openvpn binary from the app's native lib folder,
+        // so the .so files must be extracted at install time.
+        jniLibs {
+            useLegacyPackaging = true
+        }
+        resources {
+            excludes += ['META-INF/DEPENDENCIES']
+        }
+    }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+}
+
+configurations.configureEach {
+    // No Jetpack Compose UI in this app; keeps compileSdk/AGP requirements of that artifact out of the build.
+    exclude group: 'androidx.lifecycle', module: 'lifecycle-runtime-compose'
+    exclude group: 'androidx.lifecycle', module: 'lifecycle-runtime-compose-android'
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.17.0'
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    implementation 'com.google.android.material:material:1.13.0'
+    implementation 'androidx.recyclerview:recyclerview:1.4.0'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.2.0'
+
+    // OpenVPN engine (open source, built on ics-openvpn, Apache-2.0 wrapper, Maven Central).
+    implementation 'ai.bongotech:bongovpn:1.0.3'
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+}
